@@ -8,7 +8,7 @@
 ![Tanzania](https://img.shields.io/badge/Tanzania-0A0F1E?style=for-the-badge&logo=googlemaps&logoColor=8FB8FF)
 ![Laravel](https://img.shields.io/badge/Laravel-0A0F1E?style=for-the-badge&logo=laravel&logoColor=FF2D20)
 ![Flutter](https://img.shields.io/badge/Flutter-0A0F1E?style=for-the-badge&logo=flutter&logoColor=54C5F8)
-![Open to learning](https://img.shields.io/badge/Open_to-collaboration-0A0F1E?style=for-the-badge&logo=github&logoColor=A78BFA)
+![Open to learning](https://img.shields.io/badge/Open_to_collaboration-0A0F1E?style=for-the-badge&logo=github&logoColor=A78BFA)
 
 </div>
 
